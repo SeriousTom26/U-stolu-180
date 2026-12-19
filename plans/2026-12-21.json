@@ -1,0 +1,1298 @@
+{
+  "schema_version": 2,
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "servings": 2,
+  "recipe_count": 21,
+  "meat_count": 2,
+  "notes": [
+    "21 jídel pro 2 dospělé",
+    "Bez snídaňových kaší a rýžových chlebíčků",
+    "2 masová hlavní jídla za týden",
+    "Čerstvé mléčné výrobky a vejce podle vlastní tolerance; přísné vyřazování má být krátkodobé"
+  ],
+  "days": [
+    {
+      "date": "2026-12-21",
+      "day_name": "Pondělí",
+      "meals": [
+        {
+          "id": "b-tvarohove-rezy-2",
+          "category": "breakfast",
+          "family": "tvarohove-rezy",
+          "title": "Tvarohový pečený řez s meruňkami",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 40,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "bake",
+          "ingredients": [
+            {
+              "name": "tvaroh",
+              "amount": 280,
+              "unit": "g",
+              "section": "Mléčné"
+            },
+            {
+              "name": "vejce",
+              "amount": 2,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "ovesná mouka",
+              "amount": 90,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "meruňky",
+              "amount": 130,
+              "unit": "g",
+              "section": "Ovoce"
+            }
+          ],
+          "steps": [
+            "Předehřej troubu na 180 °C a vylož malou formu pečicím papírem. Polentu nebo quinou (pokud je používáš) nejprve uvař podle návodu.",
+            "Promíchej těsto či zapékací směs ze surovin; ovoce nebo zeleninu vmíchej nakonec.",
+            "Peč přibližně 25–35 minut do zpevnění a propečení středu; podávej čerstvé."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce"
+          ],
+          "image": "assets/img/b-tvarohove-rezy-2.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-vejce-s-bramborami-1",
+          "category": "lunch",
+          "family": "vejce-s-bramborami",
+          "title": "Bramborová frittata s cuketou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "omelet",
+          "ingredients": [
+            {
+              "name": "vejce",
+              "amount": 4,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "brambory",
+              "amount": 420,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "cuketa",
+              "amount": 270,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "mozzarella",
+              "amount": 140,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Brambory (pokud jsou v surovinách) nejprve uvař doměkka; ostatní zeleninu nakrájej a krátce podus na pánvi.",
+            "Vejce rozšlehej se špetkou soli, nalij na zeleninu a zakryté propeč.",
+            "Na závěr případně přidej čerstvý sýr a podávej s připravenou přílohou."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce"
+          ],
+          "image": "assets/img/l-vejce-s-bramborami-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-peceny-batat-1",
+          "category": "dinner",
+          "family": "peceny-batat",
+          "title": "Batáty s ricottou a pažitkou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 40,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "tray",
+          "ingredients": [
+            {
+              "name": "batáty",
+              "amount": 500,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "ricotta",
+              "amount": 170,
+              "unit": "g",
+              "section": "Mléčné"
+            },
+            {
+              "name": "pažitka",
+              "amount": 8,
+              "unit": "g",
+              "section": "Bylinky"
+            }
+          ],
+          "steps": [
+            "Brambory, batáty či tvrdší zeleninu nakrájej na menší kusy a rozlož na plech. Čerstvou okurku nepeč.",
+            "Lehce zakápni olejem a peč v troubě při 190–200 °C do změknutí.",
+            "Přidej čerstvý sýr až nakonec, případně jen krátce zapeč."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/d-peceny-batat-1.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day_name": "Úterý",
+      "meals": [
+        {
+          "id": "b-dynove-placicky-1",
+          "category": "breakfast",
+          "family": "dynove-placicky",
+          "title": "Dýňovo-bramborové placičky s tvarohem",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "fritter",
+          "ingredients": [
+            {
+              "name": "dýně Hokkaido",
+              "amount": 320,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "brambory",
+              "amount": 220,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "vejce",
+              "amount": 1,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "hladká mouka",
+              "amount": 60,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "tvaroh",
+              "amount": 160,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Syrovou zeleninu nebo brambory nastrouhej a dobře vymačkej přebytečnou tekutinu.",
+            "Promíchej s moukou a vejcem, ze směsi vytvaruj menší placičky.",
+            "Na troše oleje opékej z obou stran do propečení; podávej s čerstvou oblohou nebo sýrem."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce",
+            "lepek"
+          ],
+          "image": "assets/img/b-dynove-placicky-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-kureci-obed-1",
+          "category": "lunch",
+          "family": "kureci-obed",
+          "title": "Kuřecí prso s bramborami a mrkví",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "meat",
+          "season": [
+            "all"
+          ],
+          "method": "meat",
+          "ingredients": [
+            {
+              "name": "kuřecí prsa",
+              "amount": 320,
+              "unit": "g",
+              "section": "Maso"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "brambory",
+              "amount": 510,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "mrkev",
+              "amount": 300,
+              "unit": "g",
+              "section": "Zelenina"
+            }
+          ],
+          "steps": [
+            "Čerstvé maso zpracuj co nejdříve po nákupu, případně použij správně rozmražené. Nakrájej ho na menší porce a osol.",
+            "Maso zprudka zatáhni na pánvi, poté podle tloušťky a druhu dopeč či podus do bezpečného propečení; u drůbeže zkontroluj propečení ve středu.",
+            "Mezitím uvař uvedenou rýži, pohanku nebo brambory a připrav zeleninu v páře či na plechu.",
+            "Podávej hned; neskladuj maso opakovaně ohřívané několik dní."
+          ],
+          "allergens": [],
+          "image": "assets/img/l-kureci-obed-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-kremova-dynova-polevka-1",
+          "category": "dinner",
+          "family": "kremova-dynova-polevka",
+          "title": "Dýňový krém s polentovými plátky",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "soup",
+          "ingredients": [
+            {
+              "name": "dýně Hokkaido",
+              "amount": 460,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "brambory",
+              "amount": 160,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 10,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "kukuřičná krupice (polenta)",
+              "amount": 115,
+              "unit": "g",
+              "section": "Trvanlivé"
+            }
+          ],
+          "steps": [
+            "Zeleninu nakrájej na stejnoměrné kostky a krátce orestuj na troše oleje.",
+            "Zalij čerstvou vodou, vař asi 15–25 minut doměkka a rozmixuj.",
+            "Pokud jsou uvedené polenta či pohanka, uvař je zvlášť podle návodu. Z mouky s vodou připrav placku a opeč ji na suché pánvi.",
+            "Podávej s připravenou přílohou nebo čerstvým sýrem; zbytky rychle zchlaď."
+          ],
+          "allergens": [],
+          "image": "assets/img/d-kremova-dynova-polevka-1.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day_name": "Středa",
+      "meals": [
+        {
+          "id": "b-zeleninove-vajecne-muffiny-1",
+          "category": "breakfast",
+          "family": "zeleninove-vajecne-muffiny",
+          "title": "Vaječné muffiny s mrkví a pažitkou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "muffin",
+          "ingredients": [
+            {
+              "name": "vejce",
+              "amount": 4,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "pohanková mouka",
+              "amount": 110,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "mrkev",
+              "amount": 160,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "pažitka",
+              "amount": 10,
+              "unit": "g",
+              "section": "Bylinky"
+            }
+          ],
+          "steps": [
+            "Předehřej troubu na 180 °C, formu na muffiny vymaž nebo vylož košíčky.",
+            "Smíchej vejce, mouku a najemno nasekanou zeleninu; těsto rozděl do formiček.",
+            "Peč asi 20–25 minut, dokud jsou muffiny uvnitř propečené."
+          ],
+          "allergens": [
+            "vejce"
+          ],
+          "image": "assets/img/b-zeleninove-vajecne-muffiny-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-kukuricny-nakyp-3",
+          "category": "lunch",
+          "family": "kukuricny-nakyp",
+          "title": "Kukuřičný nákyp s dýní a ricottou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 45,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "bake",
+          "ingredients": [
+            {
+              "name": "kukuřičná krupice (polenta)",
+              "amount": 180,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "vejce",
+              "amount": 2,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "dýně Hokkaido",
+              "amount": 280,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "ricotta",
+              "amount": 165,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Předehřej troubu na 180 °C a vylož malou formu pečicím papírem. Polentu nebo quinou (pokud je používáš) nejprve uvař podle návodu.",
+            "Promíchej těsto či zapékací směs ze surovin; ovoce nebo zeleninu vmíchej nakonec.",
+            "Peč přibližně 25–35 minut do zpevnění a propečení středu; podávej čerstvé."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce"
+          ],
+          "image": "assets/img/l-kukuricny-nakyp-3.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-ryze-s-pecenou-zeleninou-3",
+          "category": "dinner",
+          "family": "ryze-s-pecenou-zeleninou",
+          "title": "Rýže s brokolicí a ricottou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "rice",
+          "ingredients": [
+            {
+              "name": "rýže",
+              "amount": 180,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "brokolice",
+              "amount": 280,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "ricotta",
+              "amount": 160,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Rýži propláchni a uvař čerstvou těsně před podáváním.",
+            "Zeleninu nakrájej na drobno a krátce opeč na pánvi.",
+            "Smíchej s rýží a případně čerstvým sýrem či vejcem; ihned servíruj."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/d-ryze-s-pecenou-zeleninou-3.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "day_name": "Čtvrtek",
+      "meals": [
+        {
+          "id": "b-kukuricne-placky-1",
+          "category": "breakfast",
+          "family": "kukuricne-placky",
+          "title": "Kukuřičné placky s mozzarellou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 25,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "pancake",
+          "ingredients": [
+            {
+              "name": "kukuřičná mouka",
+              "amount": 170,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "vejce",
+              "amount": 2,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "mléko bez laktózy",
+              "amount": 160,
+              "unit": "ml",
+              "section": "Mléčné"
+            },
+            {
+              "name": "mozzarella",
+              "amount": 170,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Smíchej mouku s vejci a mlékem či vodou na hladké, spíše řidší těsto.",
+            "Na lehce vymazané nepřilnavé pánvi opékej malé palačinky z obou stran dozlatova.",
+            "Na ještě vlažné palačinky dej čerstvý sýr a připravené ovoce či zeleninu."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce"
+          ],
+          "image": "assets/img/b-kukuricne-placky-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-bramborove-zapekanky-1",
+          "category": "lunch",
+          "family": "bramborove-zapekanky",
+          "title": "Zapečené brambory s brokolicí a mozzarellou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 45,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "tray",
+          "ingredients": [
+            {
+              "name": "brambory",
+              "amount": 550,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "olivový olej",
+              "amount": 15,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "brokolice",
+              "amount": 280,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "mozzarella",
+              "amount": 180,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Brambory, batáty či tvrdší zeleninu nakrájej na menší kusy a rozlož na plech. Čerstvou okurku nepeč.",
+            "Lehce zakápni olejem a peč v troubě při 190–200 °C do změknutí.",
+            "Přidej čerstvý sýr až nakonec, případně jen krátce zapeč."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/l-bramborove-zapekanky-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-pecena-mrkev-s-prilohou-3",
+          "category": "dinner",
+          "family": "pecena-mrkev-s-prilohou",
+          "title": "Pečená mrkev s rýží a kozím sýrem",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "veg",
+          "ingredients": [
+            {
+              "name": "mrkev",
+              "amount": 350,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "rýže",
+              "amount": 175,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "čerstvý kozí sýr",
+              "amount": 150,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Zeleninu očisti a nakrájej na menší porce.",
+            "Základní přílohu uvař podle návodu; zeleninu opeč či podus do změknutí.",
+            "Smíchej s čerstvým sýrem nebo vejcem podle surovin a ihned podávej."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/d-pecena-mrkev-s-prilohou-3.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day_name": "Pátek",
+      "meals": [
+        {
+          "id": "b-tvarohove-tasticky-2",
+          "category": "breakfast",
+          "family": "tvarohove-tasticky",
+          "title": "Tvarohové taštičky s meruňkami",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "balls",
+          "ingredients": [
+            {
+              "name": "tvaroh",
+              "amount": 250,
+              "unit": "g",
+              "section": "Mléčné"
+            },
+            {
+              "name": "hladká mouka",
+              "amount": 160,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "vejce",
+              "amount": 1,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "meruňky",
+              "amount": 120,
+              "unit": "g",
+              "section": "Ovoce"
+            }
+          ],
+          "steps": [
+            "Z nastrouhaných brambor nebo tvarohového základu připrav soudržné těsto s moukou.",
+            "Utvoř malé taštičky či noky, uvař je v mírně vroucí osolené vodě do provaření.",
+            "Podávej s čerstvou ricottou, tvarohem nebo zeleninou uvedenou v surovinách."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce",
+            "lepek"
+          ],
+          "image": "assets/img/b-tvarohove-tasticky-2.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-jemne-rizoto-3",
+          "category": "lunch",
+          "family": "jemne-rizoto",
+          "title": "Cuketové rizoto s čerstvým kozím sýrem",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "risotto",
+          "ingredients": [
+            {
+              "name": "kulatozrnná rýže",
+              "amount": 185,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "olivový olej",
+              "amount": 15,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "cuketa",
+              "amount": 340,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "čerstvý kozí sýr",
+              "amount": 130,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Rýži krátce zahřej na troše oleje, postupně přilévej horkou vodu a míchej.",
+            "Zeleninu zvlášť podus nebo upeč doměkka.",
+            "Když je rýže měkká, vmíchej zeleninu a až při podávání čerstvý sýr; nepoužívej dlouho skladovaný vývar."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/l-jemne-rizoto-3.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-bramborove-frittaty-1",
+          "category": "dinner",
+          "family": "bramborove-frittaty",
+          "title": "Frittata s cuketou a pažitkou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "omelet",
+          "ingredients": [
+            {
+              "name": "vejce",
+              "amount": 4,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "brambory",
+              "amount": 340,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "cuketa",
+              "amount": 260,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "pažitka",
+              "amount": 12,
+              "unit": "g",
+              "section": "Bylinky"
+            }
+          ],
+          "steps": [
+            "Brambory (pokud jsou v surovinách) nejprve uvař doměkka; ostatní zeleninu nakrájej a krátce podus na pánvi.",
+            "Vejce rozšlehej se špetkou soli, nalij na zeleninu a zakryté propeč.",
+            "Na závěr případně přidej čerstvý sýr a podávej s připravenou přílohou."
+          ],
+          "allergens": [
+            "vejce"
+          ],
+          "image": "assets/img/d-bramborove-frittaty-1.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day_name": "Sobota",
+      "meals": [
+        {
+          "id": "b-ovesne-livance-1",
+          "category": "breakfast",
+          "family": "ovesne-livance",
+          "title": "Ovesné lívance s borůvkami a tvarohem",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 20,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "pancake",
+          "ingredients": [
+            {
+              "name": "ovesná mouka",
+              "amount": 160,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "vejce",
+              "amount": 2,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "mléko bez laktózy",
+              "amount": 180,
+              "unit": "ml",
+              "section": "Mléčné"
+            },
+            {
+              "name": "tvaroh",
+              "amount": 180,
+              "unit": "g",
+              "section": "Mléčné"
+            },
+            {
+              "name": "borůvky",
+              "amount": 100,
+              "unit": "g",
+              "section": "Ovoce"
+            }
+          ],
+          "steps": [
+            "Smíchej mouku s vejci a mlékem či vodou na hladké, spíše řidší těsto.",
+            "Na lehce vymazané nepřilnavé pánvi opékej malé palačinky z obou stran dozlatova.",
+            "Na ještě vlažné palačinky dej čerstvý sýr a připravené ovoce či zeleninu."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce"
+          ],
+          "image": "assets/img/b-ovesne-livance-1.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-bramborove-placky-2",
+          "category": "lunch",
+          "family": "bramborove-placky",
+          "title": "Bramborové placičky s ricottou a cuketou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "fritter",
+          "ingredients": [
+            {
+              "name": "brambory",
+              "amount": 520,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "hladká mouka",
+              "amount": 75,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "vejce",
+              "amount": 2,
+              "unit": "ks",
+              "section": "Vejce"
+            },
+            {
+              "name": "ricotta",
+              "amount": 180,
+              "unit": "g",
+              "section": "Mléčné"
+            },
+            {
+              "name": "cuketa",
+              "amount": 180,
+              "unit": "g",
+              "section": "Zelenina"
+            }
+          ],
+          "steps": [
+            "Syrovou zeleninu nebo brambory nastrouhej a dobře vymačkej přebytečnou tekutinu.",
+            "Promíchej s moukou a vejcem, ze směsi vytvaruj menší placičky.",
+            "Na troše oleje opékej z obou stran do propečení; podávej s čerstvou oblohou nebo sýrem."
+          ],
+          "allergens": [
+            "mléko",
+            "vejce",
+            "lepek"
+          ],
+          "image": "assets/img/l-bramborove-placky-2.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-kruti-vecere-1",
+          "category": "dinner",
+          "family": "kruti-vecere",
+          "title": "Krůtí plátek s dýňovým pyré",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "meat",
+          "season": [
+            "all"
+          ],
+          "method": "meat",
+          "ingredients": [
+            {
+              "name": "krůtí prsa",
+              "amount": 320,
+              "unit": "g",
+              "section": "Maso"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "dýně Hokkaido",
+              "amount": 340,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "brambory",
+              "amount": 230,
+              "unit": "g",
+              "section": "Zelenina"
+            }
+          ],
+          "steps": [
+            "Čerstvé maso zpracuj co nejdříve po nákupu, případně použij správně rozmražené. Nakrájej ho na menší porce a osol.",
+            "Maso zprudka zatáhni na pánvi, poté podle tloušťky a druhu dopeč či podus do bezpečného propečení; u drůbeže zkontroluj propečení ve středu.",
+            "Mezitím uvař uvedenou rýži, pohanku nebo brambory a připrav zeleninu v páře či na plechu.",
+            "Podávej hned; neskladuj maso opakovaně ohřívané několik dní."
+          ],
+          "allergens": [],
+          "image": "assets/img/d-kruti-vecere-1.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "day_name": "Neděle",
+      "meals": [
+        {
+          "id": "b-pecene-brambory-rano-2",
+          "category": "breakfast",
+          "family": "pecene-brambory-rano",
+          "title": "Pečené brambory s čerstvým kozím sýrem",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 35,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "potato",
+          "ingredients": [
+            {
+              "name": "brambory",
+              "amount": 500,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "olivový olej",
+              "amount": 12,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "čerstvý kozí sýr",
+              "amount": 140,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Brambory omyj, nakrájej na menší kousky a osuš.",
+            "Na plechu je pokapej trochou oleje a peč přibližně 25–35 minut při 200 °C doměkka.",
+            "Podávej se zvoleným čerstvým sýrem a zeleninou či bylinkami."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/b-pecene-brambory-rano-2.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "l-pohankovy-hrnec-2",
+          "category": "lunch",
+          "family": "pohankovy-hrnec",
+          "title": "Pohanka s dýní a ricottou",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 30,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "salad",
+          "ingredients": [
+            {
+              "name": "pohanka",
+              "amount": 180,
+              "unit": "g",
+              "section": "Trvanlivé"
+            },
+            {
+              "name": "řepkový olej",
+              "amount": 14,
+              "unit": "ml",
+              "section": "Ostatní"
+            },
+            {
+              "name": "dýně Hokkaido",
+              "amount": 300,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "ricotta",
+              "amount": 160,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Obilninu propláchni a uvař podle návodu na obalu; nech krátce zchladnout.",
+            "Zeleninu dobře omyj, tvrdší zeleninu upeč nebo uvař doměkka.",
+            "Smíchej s čerstvým sýrem, bylinkami a trochou oleje; podávej hned."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/l-pohankovy-hrnec-2.svg",
+          "image_kind": "originální ilustrace"
+        },
+        {
+          "id": "d-jemne-zeleninove-noky-1",
+          "category": "dinner",
+          "family": "jemne-zeleninove-noky",
+          "title": "Noky s cuketou a žervé",
+          "description": "Jednoduché jídlo z čerstvých surovin, vhodné k individuálnímu otestování tolerance.",
+          "minutes": 25,
+          "servings": 2,
+          "protein": "vegetarian",
+          "season": [
+            "all"
+          ],
+          "method": "gnocchi",
+          "ingredients": [
+            {
+              "name": "bramborové noky",
+              "amount": 420,
+              "unit": "g",
+              "section": "Chlazené"
+            },
+            {
+              "name": "cuketa",
+              "amount": 300,
+              "unit": "g",
+              "section": "Zelenina"
+            },
+            {
+              "name": "žervé",
+              "amount": 165,
+              "unit": "g",
+              "section": "Mléčné"
+            }
+          ],
+          "steps": [
+            "Noky připrav podle obalu nebo z čerstvých uvařených brambor a mouky.",
+            "Zeleninu podus do změknutí v samostatné pánvi.",
+            "Noky krátce promíchej se zeleninou a čerstvým sýrem; podávej ihned."
+          ],
+          "allergens": [
+            "mléko"
+          ],
+          "image": "assets/img/d-jemne-zeleninove-noky-1.svg",
+          "image_kind": "originální ilustrace"
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "name": "batáty",
+      "unit": "g",
+      "amount": 500,
+      "section": "Zelenina"
+    },
+    {
+      "name": "brambory",
+      "unit": "g",
+      "amount": 3450,
+      "section": "Zelenina"
+    },
+    {
+      "name": "brokolice",
+      "unit": "g",
+      "amount": 560,
+      "section": "Zelenina"
+    },
+    {
+      "name": "cuketa",
+      "unit": "g",
+      "amount": 1350,
+      "section": "Zelenina"
+    },
+    {
+      "name": "dýně Hokkaido",
+      "unit": "g",
+      "amount": 1700,
+      "section": "Zelenina"
+    },
+    {
+      "name": "mrkev",
+      "unit": "g",
+      "amount": 810,
+      "section": "Zelenina"
+    },
+    {
+      "name": "borůvky",
+      "unit": "g",
+      "amount": 100,
+      "section": "Ovoce"
+    },
+    {
+      "name": "meruňky",
+      "unit": "g",
+      "amount": 250,
+      "section": "Ovoce"
+    },
+    {
+      "name": "mléko bez laktózy",
+      "unit": "ml",
+      "amount": 340,
+      "section": "Mléčné"
+    },
+    {
+      "name": "mozzarella",
+      "unit": "g",
+      "amount": 490,
+      "section": "Mléčné"
+    },
+    {
+      "name": "ricotta",
+      "unit": "g",
+      "amount": 835,
+      "section": "Mléčné"
+    },
+    {
+      "name": "tvaroh",
+      "unit": "g",
+      "amount": 870,
+      "section": "Mléčné"
+    },
+    {
+      "name": "čerstvý kozí sýr",
+      "unit": "g",
+      "amount": 420,
+      "section": "Mléčné"
+    },
+    {
+      "name": "žervé",
+      "unit": "g",
+      "amount": 165,
+      "section": "Mléčné"
+    },
+    {
+      "name": "krůtí prsa",
+      "unit": "g",
+      "amount": 320,
+      "section": "Maso"
+    },
+    {
+      "name": "kuřecí prsa",
+      "unit": "g",
+      "amount": 320,
+      "section": "Maso"
+    },
+    {
+      "name": "vejce",
+      "unit": "ks",
+      "amount": 24,
+      "section": "Vejce"
+    },
+    {
+      "name": "hladká mouka",
+      "unit": "g",
+      "amount": 295,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "kukuřičná krupice (polenta)",
+      "unit": "g",
+      "amount": 295,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "kukuřičná mouka",
+      "unit": "g",
+      "amount": 170,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "kulatozrnná rýže",
+      "unit": "g",
+      "amount": 185,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "ovesná mouka",
+      "unit": "g",
+      "amount": 250,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "pohanka",
+      "unit": "g",
+      "amount": 180,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "pohanková mouka",
+      "unit": "g",
+      "amount": 110,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "rýže",
+      "unit": "g",
+      "amount": 355,
+      "section": "Trvanlivé"
+    },
+    {
+      "name": "bramborové noky",
+      "unit": "g",
+      "amount": 420,
+      "section": "Chlazené"
+    },
+    {
+      "name": "pažitka",
+      "unit": "g",
+      "amount": 30,
+      "section": "Bylinky"
+    },
+    {
+      "name": "olivový olej",
+      "unit": "ml",
+      "amount": 42,
+      "section": "Ostatní"
+    },
+    {
+      "name": "řepkový olej",
+      "unit": "ml",
+      "amount": 84,
+      "section": "Ostatní"
+    }
+  ]
+}
